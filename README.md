@@ -14,8 +14,6 @@
 ### Главный экран
 ![Main Screen](./Screenshots/main.png)
 
-### Анимация машинки
-![Car Animation](./Screenshots/car-animation.png)
 
 ---
 
